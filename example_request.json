@@ -1,0 +1,36 @@
+{
+  "personal_info": {
+    "first_name": "Sarah",
+    "last_name": "Johnson",
+    "date_of_birth": "1988-05-20",
+    "email": "sarah.johnson@example.com",
+    "phone": "+1-415-555-0123",
+    "ssn": "456-78-9012"
+  },
+  "employment_info": {
+    "employer_name": "FinTech Solutions Inc",
+    "job_title": "Senior Product Manager",
+    "employment_type": "Full-time",
+    "years_employed": 7.5,
+    "annual_income": 180000
+  },
+  "address_info": {
+    "street": "456 Oak Avenue",
+    "city": "San Francisco",
+    "state": "CA",
+    "zip_code": "94105",
+    "country": "USA"
+  },
+  "loan_details": {
+    "loan_type": "Home",
+    "loan_amount": 400000,
+    "loan_purpose": "Purchase primary residence in San Francisco area with plans for long-term investment",
+    "desired_term_months": 360
+  },
+  "financial_info": {
+    "credit_score": 780,
+    "existing_debts": 35000,
+    "monthly_expenses": 6000,
+    "liquid_assets": 150000
+  }
+}
